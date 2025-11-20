@@ -1,0 +1,24 @@
+fatal: detected dubious ownership in repository at 'D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2'
+'D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2' is owned by:
+	BUILTIN/Administrators (S-1-5-32-544)
+but the current user is:
+	_TRONG_2/tritr (S-1-5-21-3483880744-1523478493-2161397436-1001)
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2
+fatal: detected dubious ownership in repository at 'D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2'
+'D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2' is owned by:
+	BUILTIN/Administrators (S-1-5-32-544)
+but the current user is:
+	_TRONG_2/tritr (S-1-5-21-3483880744-1523478493-2161397436-1001)
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2
+fatal: detected dubious ownership in repository at 'D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2/components/openthread/openthread'
+'D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2/components/openthread/openthread/.git' is owned by:
+	BUILTIN/Administrators (S-1-5-32-544)
+but the current user is:
+	_TRONG_2/tritr (S-1-5-21-3483880744-1523478493-2161397436-1001)
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2/components/openthread/openthread

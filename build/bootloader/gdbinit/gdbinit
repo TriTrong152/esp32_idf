@@ -1,0 +1,2 @@
+source D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2/examples/get-started/blink/build/bootloader/gdbinit/symbols
+source D:/ESP32_IDF/Espressif/frameworks/esp-idf-v5.4.2/examples/get-started/blink/build/bootloader/gdbinit/connect
